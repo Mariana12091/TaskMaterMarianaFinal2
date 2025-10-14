@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">TaskMaterMariana</string>
+    <string-array name="task_filters">
+        <item>Mostrar todo</item>
+        <item>Alta Prioridad</item>
+        <item>Tipo Trabajo</item>
+        <item>Completadas</item>
+    </string-array>
+</resources>
